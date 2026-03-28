@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GIT Tutorial - Part 2</title>
+</head>
+<body>
+    <h1>Getting Started with GIT</h1>
+    <p>In this section, we will cover the basics of setting up a GIT repository.</p>
+
+    <!-- create remote repository -->
+    <h2>Creating a Remote Repository</h2>
+    <p>To create a new remote repository, you can use a service like GitHub, GitLab, or Bitbucket. Follow the instructions on the respective platform to create a new repository.</p>
+
+    <!-- create github remote repository -->
+    <h2>Creating a GitHub Remote Repository</h2>
+    <p>To create a new repository on GitHub, follow these steps:</p>
+    <ol>
+        <li>Log in to your GitHub account.</li>
+        <li>Click on the "+" icon in the top right corner and select "New repository".</li>
+        <li>Fill in the repository name and description.</li>
+        <li>Choose the visibility (public or private) and click "Create repository".</li>
+    </ol>
+
+    <!-- add remote repo -->
+    <h2>Adding a Remote Repository</h2>
+    <p>To add a remote repository, use the following command:</p>
+    <pre><code>git remote add origin &lt;repository-url&gt;</code></pre>
+
+
+    <h2>Pushing Changes to a Remote Repository</h2>
+    <p>Once you've made changes to your local repository, you can push those changes to a remote repository using the following command:</p>
+    <pre><code>git push origin main</code></pre>
+
+    <h2>Cloning a Repository</h2>
+    <p>To clone an existing repository, use the following command:</p>
+    <pre><code>git clone &lt;repository-url&gt;</code></pre>
+
+    <h2>Pulling Changes from a Remote Repository</h2>
+    <p>To pull the latest changes from a remote repository, use the following command:</p>
+    <pre><code>git pull origin main</code></pre>
+
+    <p>
+        echo "# git-tutorial" >> README.md
+        git init
+        git add README.md
+        git commit -m "first commit"
+        git branch -M main
+        git remote add origin https://github.com/wbdmbandara/git-tutorial.git
+        git push -u origin main
+    </p>
+
+    <a href="third.html">Next: Advanced GIT Techniques</a>
+    <footer>
+        <p>&copy; 2026 GIT Tutorial</p>
+    </footer>
+</body>
+</html>
